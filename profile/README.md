@@ -40,6 +40,8 @@
 
 [打开在线礼簿 →](https://gift.vyide.com/)
 
+[查看在线礼簿普通用户操作手册（图文） →](https://github.com/ToolNeo/.github/blob/main/docs/gift-registry/user-guide.md)
+
 适合婚丧喜庆、亲友往来等场景的礼金登记。**管理端负责录入和整理，展示端通过独立只读链接打开**，可以在另一台电脑、电视或大屏上展示礼簿。
 
 ### 适用活动
